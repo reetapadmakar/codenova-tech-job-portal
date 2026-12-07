@@ -1,0 +1,6 @@
+/* Application Modal styles */
+.modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; }
+.modal { background: #fff; padding: 2rem; border-radius: 4px; width: 90%; max-width: 400px; }
+.modal .msg.success { color: green; }
+.modal .msg.error { color: red; }
+.modal-actions { display: flex; gap: 1rem; margin-top: 1rem; }

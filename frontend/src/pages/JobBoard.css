@@ -1,0 +1,42 @@
+/* JobBoard page styling */
+.job-board {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.job-board h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #2c3e50;
+}
+
+/* Grid layout for job cards */
+.job-board .job-card {
+  /* The JobCard component already has its own styling, but we keep a wrapper for grid */
+}
+
+/* Use CSS Grid to display cards responsively */
+.job-board > *:not(h2) {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+/* When loading or no results, keep layout simple */
+.job-board p {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .job-board {
+    margin: 1rem;
+    padding: 0;
+  }
+  .job-board > *:not(h2) {
+    grid-template-columns: 1fr;
+  }
+}

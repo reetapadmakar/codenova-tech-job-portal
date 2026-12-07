@@ -1,0 +1,13 @@
+/* JobFilters component styling */
+.job-filters {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.job-filters select,
+.job-filters input {
+  padding: 0.4rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}

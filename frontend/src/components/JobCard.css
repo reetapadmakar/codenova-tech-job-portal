@@ -1,0 +1,4 @@
+/* JobCard styles */
+.job-card { border: 1px solid #ddd; border-radius: 4px; padding: 1rem; margin: 1rem 0; background: #fff; }
+.job-card__title { margin: 0 0 0.5rem; }
+.job-card__apply { background: #27ae60; color: #fff; border: none; padding: 0.5rem 1rem; cursor: pointer; }
